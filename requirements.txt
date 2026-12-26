@@ -1,0 +1,2 @@
+# Cyberfinger AI v0.1 uses only the Python standard library.
+# No dependencies to install.
